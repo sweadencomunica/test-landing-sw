@@ -1,0 +1,66 @@
+:root{
+  --swa-blue:#082b73;
+  --swa-blue-2:#124896;
+  --swa-gold:#f5b51b;
+  --swa-green:#00845f;
+  --ink:#17243d;
+  --muted:#64748b;
+  --line:#e1e8f2;
+  --surface:#f5f8fc;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink)}
+.swa-module{width:100%;background:#fff;padding:34px 18px 64px}
+.swa-wrap{width:min(1260px,100%);margin:0 auto}
+.swa-hero{position:relative;overflow:hidden;min-height:330px;border-radius:26px;padding:30px 36px 34px;color:#fff;background:radial-gradient(circle at 88% 18%,rgba(245,181,27,.24),transparent 18rem),linear-gradient(118deg,var(--swa-blue) 0%,var(--swa-blue-2) 70%,var(--swa-blue) 100%);box-shadow:0 16px 42px rgba(8,43,115,.12)}
+.swa-hero::before{content:"";position:absolute;width:310px;height:310px;right:-120px;top:-145px;border-radius:50%;background:var(--swa-gold)}
+.swa-hero::after{content:"";position:absolute;width:150px;height:150px;right:12%;bottom:-95px;border-radius:50%;background:rgba(255,255,255,.08)}
+.swa-hero-top{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:38px}
+.swa-logo{height:58px;width:auto;max-width:220px;object-fit:contain}
+.swa-pill{padding:9px 13px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);border-radius:999px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.swa-hero-copy{position:relative;z-index:1;max-width:760px}
+.swa-kicker{margin:0 0 12px;color:#ffda6f;font-size:13px;font-weight:850;text-transform:uppercase;letter-spacing:.14em}
+.swa-hero h1{margin:0;max-width:700px;font-size:clamp(40px,6vw,72px);line-height:.97;letter-spacing:-.055em}
+.swa-actions{margin-top:28px}
+.swa-cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:14px;background:var(--swa-gold);color:var(--swa-blue);text-decoration:none;font-weight:900;box-shadow:0 10px 28px rgba(245,181,27,.24);transition:.18s ease}
+.swa-cta:hover{transform:translateY(-2px);box-shadow:0 13px 30px rgba(245,181,27,.3)}
+.swa-benefits{padding-top:30px;scroll-margin-top:20px}
+.swa-section-title{margin:0 0 16px;color:var(--swa-blue);font-size:clamp(27px,3vw,37px);line-height:1.1;letter-spacing:-.035em}
+.swa-city-widget{display:flex;gap:6px;padding:6px;margin-bottom:24px;overflow-x:auto;border:1px solid #f0d98c;border-radius:15px;background:linear-gradient(90deg,#fff8df 0%,#fff3c7 100%);box-shadow:0 5px 16px rgba(8,43,115,.05);scrollbar-width:none}
+.swa-city-widget::-webkit-scrollbar{display:none}
+.swa-city-tab{flex:0 0 auto;border:0;padding:10px 20px;border-radius:10px;background:transparent;color:var(--swa-blue);cursor:pointer;font-size:14px;font-weight:800;transition:.18s ease}
+.swa-city-tab:hover{background:rgba(255,255,255,.72)}
+.swa-city-tab[aria-selected="true"]{background:var(--swa-blue);color:#fff;box-shadow:0 4px 12px rgba(8,43,115,.18)}
+.swa-panel{display:none}.swa-panel.active{display:block;animation:swaFade .2s ease}
+@keyframes swaFade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.swa-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.swa-grid.swa-grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.swa-card{position:relative;overflow:hidden;min-height:334px;display:flex;flex-direction:column;padding:26px;border:1px solid #dde6f1;border-radius:22px;background:#fff;box-shadow:0 12px 30px rgba(8,43,115,.075)}
+.swa-card::after{content:"";position:absolute;right:-48px;bottom:-48px;width:120px;height:120px;border-radius:50%;background:#fff1bd;opacity:.56}
+.swa-card-top{position:relative;z-index:1;display:flex;align-items:center;gap:18px;margin-bottom:20px}
+.swa-partner-logo{width:82px;height:82px;flex:0 0 82px;display:grid;place-items:center;overflow:hidden;border:1px solid #e0e7f0;border-radius:18px;background:#fff;box-shadow:0 5px 16px rgba(8,43,115,.055)}
+.swa-partner-logo img{width:100%;height:100%;object-fit:contain;padding:7px}
+.swa-name h3{margin:0;color:var(--ink);font-size:20px;line-height:1.15;font-weight:850;letter-spacing:-.015em}
+.swa-place{margin-top:3px;color:var(--muted);font-size:12px;font-weight:700}
+.swa-place::before{content:"●";margin-right:4px;color:#72829a;font-size:10px}
+.swa-deals{position:relative;z-index:1;display:grid;gap:0;margin-top:auto;padding-top:12px}
+.swa-deal{padding:14px 2px;border:0;background:transparent;color:#43526a;font-size:15px;line-height:1.5}
+.swa-deal + .swa-deal{border-top:1px solid #e6ebf2}
+.swa-deal strong{display:block;margin-bottom:3px;color:var(--swa-green);font-size:18px;line-height:1.2;font-weight:900}
+.swa-secondary{color:#5d6b82}.swa-secondary b{color:var(--swa-blue)}
+.swa-service-note{margin-top:11px;padding-top:12px;border-top:1px solid #e6ebf2;color:#6b7890;font-size:13px;line-height:1.45}
+.swa-card.swa-omni{grid-column:1/-1;min-height:auto}
+.swa-omni-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:8px;border-top:1px solid #e6ebf2}
+.swa-offer{padding:20px 22px 8px;border:0;background:transparent}
+.swa-offer + .swa-offer{border-left:1px solid #e6ebf2}
+.swa-offer h4{margin:0 0 8px;color:var(--swa-blue);font-size:17px;line-height:1.25}
+.swa-offer p{margin:0;color:#43526a;font-size:14px;line-height:1.5}
+.swa-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-top:10px}
+.swa-price strong{color:var(--swa-green);font-size:22px}.swa-price span{color:#7b8799;font-size:12px}
+.swa-grid.single{grid-template-columns:minmax(0,720px);justify-content:center}
+.swa-grid.single .swa-card{min-height:250px}
+.swa-grid.single .swa-deals{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.swa-grid.single .swa-deal + .swa-deal{border-top:0;border-left:1px solid #e6ebf2;padding-left:22px}
+@media(max-width:860px){.swa-grid,.swa-grid.swa-grid-2{grid-template-columns:1fr}.swa-card.swa-omni{grid-column:1/-1}.swa-omni-grid{grid-template-columns:1fr}.swa-offer + .swa-offer{border-left:0;border-top:1px solid #e6ebf2}.swa-grid.single .swa-deals{grid-template-columns:1fr;gap:0}.swa-grid.single .swa-deal + .swa-deal{border-left:0;border-top:1px solid #e6ebf2;padding-left:2px}}
+@media(max-width:600px){.swa-module{padding:16px 10px 46px}.swa-hero{min-height:auto;padding:22px 20px 28px;border-radius:22px}.swa-hero-top{margin-bottom:30px}.swa-logo{height:48px}.swa-pill{display:none}.swa-cta{width:100%}.swa-card{min-height:auto}.swa-city-tab{padding:9px 14px}}
