@@ -1,4 +1,3 @@
-
 const tabs=document.querySelectorAll('.tab');
 const panels=document.querySelectorAll('.panel');
 tabs.forEach(tab=>tab.addEventListener('click',()=>{
